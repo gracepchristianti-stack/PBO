@@ -18,7 +18,8 @@ Materi yang dipelajari pada pertemuan ini meliputi:
 
 ## Penerapan dalam Source Code Project Monitoring dan Perawatan Tanaman
 Materi diterapkan pada file berikut:
-(: Project Monitoring dan Perawatan Tanaman menggunakan Hierarchical Inheritance)
+
+(CATATAN: Project Monitoring dan Perawatan Tanaman menggunakan Hierarchical Inheritance)
 
 • Tanaman.java – Berperan sebagai superclass yang memiliki atribut dan method utama.
 
