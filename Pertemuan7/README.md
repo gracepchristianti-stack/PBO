@@ -24,6 +24,5 @@ Materi diterapkan pada file berikut:
 ## Source Code
 Folder ini berisi file Java yang digunakan untuk menunjukkan proses pembuatan dan penggunaan objek dalam program Monitoring dan Perawatan Tanaman.
 
-Tujuan Pembelajaran
-
+## Tujuan Pembelajaran
 Memahami konsep dasar pengelolaan memori serta proses pembuatan objek dalam program Java.
