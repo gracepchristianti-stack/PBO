@@ -13,6 +13,3 @@ Pada pertemuan ini terdapat beberapa latihan program Java:
 1. Keliling Lingkaran
 2. Luas Persegi Panjang
 3. Luas Segitiga
-
-## Catatan
-Folder ini berisi source code latihan pada Pertemuan 1.
