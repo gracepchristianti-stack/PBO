@@ -1,25 +1,28 @@
-##cPertemuan 4: Function and Parameter
-Repository ini berisi kumpulan source code dan hasil latihan praktikum mata kuliah Pemrograman Berorientasi Objek (PBO) pada Pertemuan 4.
+## Pertemuan 4: Function and Parameter
+Repository ini berisi kumpulan source code dan hasil latihan praktikum mata kuliah Pemrograman Berorientasi Objek (PBO) pada Pertemuan 4. Materi diterapkan melalui project saya yaitu program Monitoring dan Perawatan Tanaman.
 
 ## Materi Pembelajaran
 Materi yang dipelajari pada pertemuan ini meliputi:
 
-• Function – Memahami fungsi sebagai kumpulan perintah yang dijalankan ketika dipanggil.
+• Function / Method – Penggunaan method untuk menjalankan proses tertentu dalam program.
 
-• Parameter – Memahami penggunaan parameter untuk menerima nilai pada fungsi.
+• Parameter – Penggunaan parameter untuk mengirimkan data ke dalam constructor dan method.
 
-• Returning Value – Memahami fungsi yang mengembalikan nilai.
+• Returning Value – Penggunaan method yang mengembalikan nilai.
 
-• Void Function – Mengenal fungsi yang tidak mengembalikan nilai.
+• Void Function – Penggunaan method yang menjalankan perintah tanpa mengembalikan nilai.
 
-• Value Parameter – Memahami parameter yang menerima salinan nilai.
+## Penerapan dalam Source Code
+Materi diterapkan pada file berikut:
 
-• Reference Parameter – Memahami parameter yang berkaitan dengan alamat memori.
+• Tanaman.java – Method getNama(), getTinggi(), dan getKelembaban() sebagai contoh method yang mengembalikan nilai, serta tampilkanInfo() sebagai void method.
 
-• Fungsi Rekursif – Memahami fungsi yang memanggil dirinya sendiri.
+• Jadwal.java – Constructor dengan parameter siram, pupuk, dan pangkas.
+
+• Main.java – Pemanggilan method tampilkanInfo() dan tampilkanJadwal().
 
 ## Source Code
-Folder ini berisi file Java yang digunakan untuk penerapan materi Pertemuan 4.
+Folder ini berisi file Java yang digunakan untuk membuat program Monitoring dan Perawatan Tanaman.
 
 ## Tujuan Pembelajaran
-Memahami function dan parameter serta mampu membuat dan menerapkannya dalam pembuatan program menggunakan bahasa Java.
+Memahami penggunaan function, parameter, dan method serta menerapkannya dalam program Monitoring dan Perawatan Tanaman menggunakan bahasa Java.
