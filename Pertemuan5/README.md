@@ -36,5 +36,5 @@ Materi diterapkan pada file berikut:
 ## Source Code
 Folder ini berisi file Java yang menerapkan konsep class, object, constructor, dan encapsulation dalam program Monitoring dan Perawatan Tanaman.
 
-Tujuan Pembelajaran
+## Tujuan Pembelajaran
 Memahami konsep encapsulation serta menerapkan pembungkusan data, penggunaan access modifier, getter, dan constructor dalam program Java.
