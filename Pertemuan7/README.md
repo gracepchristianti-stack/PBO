@@ -12,7 +12,7 @@ Materi yang dipelajari pada pertemuan ini meliputi:
 
 • Stack dan Heap – Mengenal pembagian memori yang berkaitan dengan variabel lokal dan objek.
 
-## Penerapan dalam Source Code
+## Penerapan dalam Source Code Project Monitoring dan Perawatan Tanaman
 Materi diterapkan pada file berikut:
 
 • Main.java – Pembuatan objek TanamanHias, TanamanBuah, TanamanSayur, dan Jadwal menggunakan keyword new.
