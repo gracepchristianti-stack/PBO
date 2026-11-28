@@ -13,7 +13,7 @@ Materi yang dipelajari pada pertemuan ini meliputi:
 
 ## Source Code
 
-Folder ini berisi file Java yang digunakan untuk latihan dan penerapan materi Pertemuan 2.
+Folder ini berisi file Java yang digunakan untuk penerapan materi Pertemuan 2.
 
 ## Tujuan Pembelajaran
 
