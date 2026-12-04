@@ -27,9 +27,3 @@ Program ini menggunakan contoh hewan, yaitu Mamalia, Reptil, dan Unggas.
 Polymorphism diterapkan melalui method `bergerak()` yang di-override pada class Mamalia, Reptil, dan Unggas.
 
 Ketiga objek menggunakan tipe referensi `Hewan`, tetapi menghasilkan cara bergerak yang berbeda sesuai dengan jenis hewannya.
-
-## Bahasa Pemrograman
-Java
-
-## Mata Kuliah
-Object Oriented Programming (OOP)
