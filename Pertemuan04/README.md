@@ -1,4 +1,4 @@
-## Pertemuan 4: Function and Paramete
+## Pertemuan 4: Function and Parameter
 Repository ini berisi kumpulan source code dan hasil latihan praktikum mata kuliah Pemrograman Berorientasi Objek (PBO) pada Pertemuan 4. Materi diterapkan melalui project saya yaitu program Monitoring dan Perawatan Tanaman.
 
 ## Materi Pembelajaran
