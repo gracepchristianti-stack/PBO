@@ -1,4 +1,4 @@
-## Pertemuan 5: Encapsulatio
+## Pertemuan 5: Encapsulation
 Repository ini berisi kumpulan source code dan hasil latihan praktikum mata kuliah Pemrograman Berorientasi Objek (PBO) pada Pertemuan 5-6. Materi diterapkan melalui konsep encapsulation dalam program Monitoring dan Perawatan Tanaman.
 
 ## Materi Pembelajaran
