@@ -1,4 +1,4 @@
-# Pertemuan 10 - Polymorphis
+# Pertemuan 10 - Polymorphism
 
 ## Rangkuman Materi
 
@@ -30,9 +30,6 @@ Ketiga objek menggunakan tipe referensi `Hewan`, tetapi menghasilkan cara berger
 
 ## Project Individu: Monitoring Tanaman
 
-- **Tanaman.java**: Class induk (nama, tinggi, kelembaban, `tampilkanInfo()`).
-- **TanamanHias.java, TanamanBuah.java, TanamanSayur.java**: Class turunan dari Tanaman.
-- **Jadwal.java**: Jadwal siram, pupuk, dan pangkas.
-- **Main.java**: Class utama untuk input data dan menampilkan menu.
+Polymorphism diterapkan melalui method `tampilkanInfo()` yang di-override pada class TanamanHias, TanamanBuah, dan TanamanSayur.
 
-Polymorphism diterapkan dengan meng-override `tampilkanInfo()` pada ketiga class turunan. Dengan tipe referensi `Tanaman`, jenis tanaman yang ditampilkan berbeda sesuai objeknya.
+Ketiga objek menggunakan tipe referensi `Tanaman`, tetapi menampilkan jenis yang berbeda sesuai dengan objeknya.
