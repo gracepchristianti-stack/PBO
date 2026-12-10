@@ -1,4 +1,4 @@
-## Pertemuan 9: Inheritanc
+## Pertemuan 9: Inheritance
 Repository ini berisi kumpulan source code dan hasil latihan praktikum mata kuliah Pemrograman Berorientasi Objek (PBO) pada Pertemuan 8-9. Materi diterapkan melalui konsep pewarisan class dalam program Monitoring Tanaman.
 
 ## Materi Pembelajaran
