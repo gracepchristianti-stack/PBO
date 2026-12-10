@@ -1,4 +1,4 @@
-# Pertemuan 2 - Tipe Data, Variabel, Method dan Ekspresi dalam OO
+# Pertemuan 2 - Tipe Data, Variabel, Method dan Ekspresi dalam OOP
 
 Repository ini berisi kumpulan source code dan hasil latihan praktikum mata kuliah Pemrograman Berorientasi Objek (PBO) pada Pertemuan 2.
 
