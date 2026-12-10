@@ -1,4 +1,4 @@
-## Pertemuan 3: Control Statemen
+## Pertemuan 3: Control Statement
 Repository ini berisi kumpulan source code dan hasil latihan praktikum mata kuliah Pemrograman Berorientasi Objek (PBO) pada Pertemuan 3.
 
 ## Materi Pembelajaran
