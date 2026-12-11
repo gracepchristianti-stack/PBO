@@ -60,4 +60,4 @@ Proses pengecekan selesai
 
 Masukkan bilangan a: 
 
-Jika pengguna memasukkan b = 0, program akan mengulang input.
+## Jika pengguna memasukkan b = 0, program akan mengulang input.
