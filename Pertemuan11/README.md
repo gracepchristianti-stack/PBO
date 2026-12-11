@@ -1,5 +1,5 @@
 # Soal 1 - Tebak Output 
-** Output: **  
+## Output
 
 A
 
@@ -9,9 +9,11 @@ D
 
 E
 
-** Penjelasan: ** 
+## Penjelasan
 
 Baris "B" tidak tercetak. Program mencetak "A", lalu mengakses angka[3]. Array angka hanya punya indeks 0 sampai 2, jadi terlempar ArrayIndexOutOfBoundsException. Eksekusi di blok try langsung berhenti, sehingga println("B") dilewati. Program masuk ke catch dan mencetak "C". Blok finally selalu dijalankan dan mencetak "D". Karena exception sudah ditangani, program lanjut dan mencetak "E".
+
+---
 
 # Soal 2 - Identifikasi Jenis Exception
 1. int hasil = 15 / 0; → ArithmeticException (pembagian bilangan bulat dengan nol)
