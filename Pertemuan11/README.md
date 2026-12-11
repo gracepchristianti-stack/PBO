@@ -1,5 +1,5 @@
-## Soal 1 - Tebak Output 
-Output: 
+# Soal 1 - Tebak Output 
+** Output: **  
 
 A
 
@@ -9,18 +9,18 @@ D
 
 E
 
-Penjelasan:
+** Penjelasan: ** 
 
 Baris "B" tidak tercetak. Program mencetak "A", lalu mengakses angka[3]. Array angka hanya punya indeks 0 sampai 2, jadi terlempar ArrayIndexOutOfBoundsException. Eksekusi di blok try langsung berhenti, sehingga println("B") dilewati. Program masuk ke catch dan mencetak "C". Blok finally selalu dijalankan dan mencetak "D". Karena exception sudah ditangani, program lanjut dan mencetak "E".
 
-## Soal 2 - Identifikasi Jenis Exception
+# Soal 2 - Identifikasi Jenis Exception
 1. int hasil = 15 / 0; → ArithmeticException (pembagian bilangan bulat dengan nol)
 2. String nama = null; nama.length(); → NullPointerException (memanggil method pada objek null)
 3. Integer.parseInt("sepuluh"); → NumberFormatException (string tidak bisa dikonversi ke angka)
 4. data[5] pada array berisi 2 elemen → ArrayIndexOutOfBoundsException (indeks di luar batas)
 
-## Soal 3 - Cari dan Perbaiki Bug (Debugging)
-Kesalahan pada Kode
+# Soal 3 - Cari dan Perbaiki Bug (Debugging)
+** Kesalahan pada Kode **
 
 • Kesalahan 1: Urutan catch salah
 
@@ -32,21 +32,21 @@ Class InputMismatchException perlu di import agar bisa digunakan dalam kode.
 
 Kode Perbaikan ada di file Soal3.java
 
-Penjelasan:
+** Penjelasan: ** 
 
 Urutan catch diubah dengan menempatkan InputMismatchException terlebih dahulu, baru Exception. Selain itu, sc.nextLine() digunakan untuk menghapus input yang salah supaya program tidak terus mengalami error yang sama. Jadi, program akan meminta pengguna memasukkan umur lagi sampai input yang dimasukkan berupa angka.
 
 ## Soal 4 -  Penggunaan throw dan throws
-Output:
+** Output: **
 
 Error: Saldo tidak mencukupi
 
-Keterangan:
+** Keterangan: **
 
 throw dipakai untuk melontarkan exception di dalam method. throws Exception pada deklarasi method memberi tahu pemanggil bahwa method ini bisa melempar exception, sehingga pemanggil wajib menanganinya dengan try-catch.
 
 ## Soal 5 - Praktik Ngoding (Multi-catch + Loop + finally)
-Output:
+** Output: ** 
 
 Masukkan bilangan a: 10
 
