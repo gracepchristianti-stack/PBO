@@ -22,33 +22,33 @@ Baris "B" tidak tercetak. Program mencetak "A", lalu mengakses angka[3]. Array a
 4. data[5] pada array berisi 2 elemen → ArrayIndexOutOfBoundsException (indeks di luar batas)
 
 # Soal 3 - Cari dan Perbaiki Bug (Debugging)
-** Kesalahan pada Kode **
+## Kesalahan pada Kode
 
-• Kesalahan 1: Urutan catch salah
+- Kesalahan 1: Urutan catch salah
 
 catch (Exception e) diletakkan sebelum catch (InputMismatchException e). Karena InputMismatchException merupakan turunan dari Exception, maka error tersebut sudah ditangkap oleh catch pertama. Akibatnya, catch kedua tidak bisa dijalankan.
 
-• Kesalahan 2: Import InputMismatchException belum ada
+- Kesalahan 2: Import InputMismatchException belum ada
 
 Class InputMismatchException perlu di import agar bisa digunakan dalam kode.
 
-Kode Perbaikan ada di file Soal3.java
+## Kode Perbaikan ada di file Soal3.java
 
-** Penjelasan: ** 
+## Penjelasan
 
 Urutan catch diubah dengan menempatkan InputMismatchException terlebih dahulu, baru Exception. Selain itu, sc.nextLine() digunakan untuk menghapus input yang salah supaya program tidak terus mengalami error yang sama. Jadi, program akan meminta pengguna memasukkan umur lagi sampai input yang dimasukkan berupa angka.
 
-## Soal 4 -  Penggunaan throw dan throws
-** Output: **
+# Soal 4 -  Penggunaan throw dan throws
+## Output
 
 Error: Saldo tidak mencukupi
 
-** Keterangan: **
+## Keterangan
 
 throw dipakai untuk melontarkan exception di dalam method. throws Exception pada deklarasi method memberi tahu pemanggil bahwa method ini bisa melempar exception, sehingga pemanggil wajib menanganinya dengan try-catch.
 
-## Soal 5 - Praktik Ngoding (Multi-catch + Loop + finally)
-** Output: ** 
+# Soal 5 - Praktik Ngoding (Multi-catch + Loop + finally)
+## Output
 
 Masukkan bilangan a: 10
 
@@ -61,4 +61,3 @@ Proses pengecekan selesai
 Masukkan bilangan a: 
 
 Jika pengguna memasukkan b = 0, program akan mengulang input.
-
