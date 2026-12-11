@@ -41,11 +41,15 @@ Urutan catch diubah dengan menempatkan InputMismatchException terlebih dahulu, b
 # Soal 4 -  Penggunaan throw dan throws
 ## Output
 
+Masukkan saldo: 50000
+
+Masukkan jumlah penarikan: 100000
+
 Error: Saldo tidak mencukupi
 
 ## Keterangan
 
-throw dipakai untuk melontarkan exception di dalam method. throws Exception pada deklarasi method memberi tahu pemanggil bahwa method ini bisa melempar exception, sehingga pemanggil wajib menanganinya dengan try-catch.
+Scanner digunakan untuk input saldo dan jumlah penarikan. throw dan throws digunakan untuk menangani exception, sedangkan try-catch digunakan untuk menangkap error dan menampilkan pesannya.
 
 # Soal 5 - Praktik Ngoding (Multi-catch + Loop + finally)
 ## Output
