@@ -1,4 +1,4 @@
-# Monitoring Tanam
+# Monitoring Tanaman 
 
 Program Java berorientasi objek untuk memantau kelembaban tanaman dan mencatat jadwal perawatannya (siram, pupuk, dan pangkas). Status "perlu disiram" ditentukan oleh jenis tanaman: Hias (batas 40%), Buah (batas 50%), dan Sayur (batas 60%).
 
