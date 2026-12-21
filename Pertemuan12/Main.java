@@ -1,45 +1,56 @@
-package QuizSatu;
+package QuizDua;
 
 import java.util.Scanner;
-import java.util.InputMismatchException;
+import java.util.InputMismatchException;;
 
 public class Main {
-     public static void main(String[] args) {
-
+    public static void main(String[] args) {
         Scanner input = new Scanner(System.in);
+        boolean berhasil = false;
 
-        Hewan hewan;
+        while(berhasil) {
+            try {
+                System.out.println("Program Parkir");
+                System.out.println("1. Motor");
+                System.out.println("2. Mobil");
+                System.out.println("3.Bus");
 
-        System.out.println("1. Kucing");
-        System.out.println("2. Anjing");
+                System.out.print("Pilih jenis kendaran: ");
+                int pilihan = input.nextInt();
 
-        try {
-            System.out.print("Masukkan pilihan: ");
-            int pilihan = input.nextInt();
+                Kendaraan kendaraan;
 
-            if (pilihan == 1) {
-                hewan = new Kucing();
-                System.out.println("Hewan yang dipilih: Kucing");
-                System.out.print("Suara hewan: ");
-                hewan.suara();
-
-            } else if (pilihan == 2) {
-                hewan = new Anjing();
-                System.out.println("Hewan yang dipilih: Anjing");
-                System.out.print("Suara hewan: ");
-                hewan.suara();
-
-            } else {
-                System.out.println("Pilihan hewan tidak tersedia.");
+                if(pilihan == 1) {
+                    kendaraan = new Motor();
+                } else if (pilihan == 2) {
+                    kendaraan = new Mobil();
+                } else if (pilihan == 3) {
+                    kendaraan = new Bus();
+                } else {
+                    throw new IllegalArgumentException(" Pilihan kendaraan tidak tersedia")
             }
 
+            System.out.print("Masukkan lama parkir: ");
+            int jam = input.nextInt();
+
+            if (jam <= 0) {
+                throw new IllegalArgumentException("Lama parkir harus lebih dari 0.");
+            }
+
+            int total = kendaraan.hitungBiaya(jam);
+
+            System.out.println("Struk Parkir");
+            System.out.println("Jenis kendaraan: " + kendaraan.JenisKendaraan);
+            System.out.println("Tarif per jam: Rp " + kendaraan.tarif);
+            System.out.println("Lama parkir: " + jam + "jam");
+            System.out.println("Total biaya: Rp" + total);
+
+            berhasil = true;
+
         } catch (InputMismatchException e) {
-            System.out.println("Upss terjadi kesalahan");
-            System.out.println("Input harus berupa angka yaa");
-
+            System.out.println(e.getMessage());
+        } finally {
+            System.out.println("Proses parkir selesai");
         }
-
-        input.close();
-
     }
 }
