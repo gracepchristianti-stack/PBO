@@ -1,10 +1,8 @@
 # Penjelasan Codingan 
 
-## Program Suara Hewan (QuizSat
+## Program Suara Hewan (QuizSatu)
 
 Program ini digunakan untuk menampilkan suara hewan berdasarkan pilihan pengguna.
-
-** File	Penjelasan ** 
 
 • Hewan.java	Class induk yang memiliki method suara() untuk menampilkan suara hewan secara umum.
 
@@ -27,8 +25,6 @@ Program ini digunakan untuk menampilkan suara hewan berdasarkan pilihan pengguna
 ## Program Parkir Kendaraan (QuizDua) 
 
 Program ini digunakan untuk memilih jenis kendaraan dan menghitung biaya parkir berdasarkan lama waktu parkir.
-
-** File	Penjelasan **
 
 • Kendaraan.java	Class induk yang menyimpan jenis kendaraan, tarif, dan method hitungBiaya().
 
